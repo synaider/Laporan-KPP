@@ -1,0 +1,14 @@
+:host { display: block; }
+.alat { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .7rem; font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; }
+button { font: 600 .9rem/1 "Plus Jakarta Sans", "Segoe UI", sans-serif; padding: .6rem .95rem; border-radius: 9px; border: 1px solid #d5dfe1; background: #fff; color: #15292c; cursor: pointer; }
+button:hover { border-color: #00786e; color: #00786e; }
+button:focus-visible { outline: 3px solid #8fc9c4; outline-offset: 1px; }
+button.utama { background: #00786e; border-color: #00786e; color: #fff; }
+button.utama:hover { background: #00594f; }
+button[hidden] { display: none; }
+.kabar { color: #00786e; font-size: .9rem; font-weight: 600; }
+.kabar.gagal { color: #a8322a; }
+.lembar { background: #fff; display: grid; place-items: center; min-height: 160px; }
+.lembar img { display: block; }
+.lembar:fullscreen { padding: 0; }
+.tunggu { color: #54696d; font: 400 .95rem "Plus Jakarta Sans", "Segoe UI", sans-serif; }
